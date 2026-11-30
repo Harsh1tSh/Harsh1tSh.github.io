@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Harshit Sharma — Full-stack & ML Engineer</title>
+  <meta name="description" content="Harshit Sharma builds products end to end: PyTorch models, FastAPI services and WebGL interfaces. Unmix, DataVisual, Tide and more.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Harshit Sharma — Full-stack & ML Engineer">
+  <meta property="og:description" content="Models, APIs and interfaces, built end to end.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harsh1tsh.github.io/">
+  <meta property="og:image" content="https://harsh1tsh.github.io/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://harsh1tsh.github.io/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <!-- loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__top mono"><span>Harshit Sharma</span><span>Portfolio / 2026</span></div>
+    <div class="loader__count serif"><span data-count>000</span></div>
+    <div class="loader__bar"><i></i></div>
+  </div>
+
+  <canvas class="webgl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label mono">Open</span></div>
+  <div class="preview" aria-hidden="true"><div class="preview__inner"></div></div>
+  <div class="sources" aria-hidden="true"></div>
+
+  <!-- HUD -->
+  <header class="hud mono">
+    <a class="hud__progress" href="#top" aria-label="Back to top">
+      <span class="hud__bar"><i></i></span>
+      <span class="hud__pct" data-pct>0%</span>
+    </a>
+    <nav class="hud__links" aria-label="Elsewhere">
+      <a href="https://github.com/Harsh1tSh" target="_blank" rel="noopener" data-scramble>GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/harshit-sharma-6b883a193/" target="_blank" rel="noopener" data-scramble>LinkedIn ↗</a>
+      <button class="hud__theme" type="button" data-theme-toggle aria-label="Invert colours">◐</button>
+      <a class="hud__box" href="#contact" data-scramble>Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1. hero -->
+    <section class="hero" data-section="hero">
+      <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+      <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+      <h1 class="hero__title serif" data-split>Harshit Sharma</h1>
+      <div class="hero__meta mono">
+        <p data-fade>(Full-stack)<br>&amp; ML engineer</p>
+        <p data-fade>Hamirpur, India<br><span data-clock>--:--</span> local time</p>
+        <p data-fade><span class="sq"></span>B.Tech + M.Tech<br>NIT Hamirpur</p>
+        <p data-fade>Now building<br><a href="#unmix" data-scramble>Unmix ↗</a></p>
+      </div>
+      <div class="hero__foot mono">
+        <a class="hero__down" href="#about" aria-label="Scroll to about">↓</a>
+        <p data-fade>Models, APIs and interfaces —<br>built end to end.</p>
+        <p class="hero__hint" data-fade>Scroll to split the signal</p>
+      </div>
+    </section>
+
+    <!-- 2. one signal, seven sources -->
+    <section class="split" id="about" data-section="split">
+      <div class="split__stick">
+        <p class="split__tag mono"><span>/ About</span><span>On GitHub since 2021</span></p>
+        <p class="split__text serif" data-words>
+          I’m Harshit, an engineer who builds products end to end. I train the model, write the API that serves it, and draw the interface in WebGL.
+        </p>
+        <p class="split__sub mono" data-split-sub>One engineer <span>→</span> seven sources</p>
+      </div>
+    </section>
+
+    <!-- 3. index of work -->
+    <section class="work" id="work" data-section="work">
+      <div class="work__head mono">
+        <span>/ Selected work</span><span>Hover to preview — click to open</span><span>(07)</span>
+      </div>
+      <div class="work__cols mono" aria-hidden="true">
+        <span>Project</span><span>What it does</span><span>Stack</span><span>Year</span><span></span>
+      </div>
+      <ol class="work__list">
+        <li><a class="row" href="https://github.com/Harsh1tSh/unmix" target="_blank" rel="noopener" data-preview="/img/unmix-hover.webp" data-color="#ff5d8f">
+          <span class="row__name serif"><i class="dot"></i>Unmix</span><span class="row__what mono">Splits a song into its sources</span><span class="row__stack mono">PyTorch · FastAPI · WebGL</span><span class="row__year mono">2026</span><span class="row__go mono">Code ↗</span></a></li>
+        <li><a class="row" href="https://harsh1tsh.github.io/datavisual/" target="_blank" rel="noopener" data-preview="/img/datavisual-dark.webp" data-color="#4ade80">
+          <span class="row__name serif"><i class="dot"></i>DataVisual</span><span class="row__what mono">Schema drawings into SQL migrations</span><span class="row__stack mono">JavaScript · SQL</span><span class="row__year mono">2026</span><span class="row__go mono">Live ↗</span></a></li>
+        <li><a class="row" href="https://github.com/Harsh1tSh/tide" target="_blank" rel="noopener" data-preview="/img/tide-phones.webp" data-color="#ff8a3d">
+          <span class="row__name serif"><i class="dot"></i>Tide</span><span class="row__what mono">Rides out the urge to scroll</span><span class="row__stack mono">React · Workers · D1</span><span class="row__year mono">2026</span><span class="row__go mono">Code ↗</span></a></li>
+        <li><a class="row" href="https://github.com/Harsh1tSh/lyriclight" target="_blank" rel="noopener" data-preview="/img/lyriclight.webp" data-color="#7dd3fc">
+          <span class="row__name serif"><i class="dot"></i>LyricLight</span><span class="row__what mono">One photo + a song → a lyric reel</span><span class="row__stack mono">Python · Depth models</span><span class="row__year mono">2026</span><span class="row__go mono">Code ↗</span></a></li>
+        <li><a class="row" href="https://github.com/Harsh1tSh/sky-skirmish" target="_blank" rel="noopener" data-preview="/img/sky-foundry.webp" data-color="#facc15">
+          <span class="row__name serif"><i class="dot"></i>Sky Skirmish</span><span class="row__what mono">Jetpack shooter, art drawn in code</span><span class="row__stack mono">TypeScript · Canvas</span><span class="row__year mono">2026</span><span class="row__go mono">Code ↗</span></a></li>
+        <li><a class="row" href="https://mynotion-blue.vercel.app" target="_blank" rel="noopener" data-preview="/img/mynotion-start.webp" data-color="#c4b5fd">
+          <span class="row__name serif"><i class="dot"></i>MyNotion</span><span class="row__what mono">Real-time workspace for friends</span><span class="row__stack mono">Supabase · Vercel</span><span class="row__year mono">2026</span><span class="row__go mono">Live ↗</span></a></li>
+        <li><a class="row" href="https://github.com/Harsh1tSh/AI-Project-Planner" target="_blank" rel="noopener" data-preview="/img/planner.webp" data-color="#f472b6">
+          <span class="row__name serif"><i class="dot"></i>AI Planner</span><span class="row__what mono">Two CAMEL agents plan a project</span><span class="row__stack mono">Python · CAMEL-AI</span><span class="row__year mono">2025</span><span class="row__go mono">Code ↗</span></a></li>
+      </ol>
+    </section>
+
+    <!-- 4. close-ups, pinned and scrolled sideways -->
+    <section class="close" id="unmix" data-section="close">
+      <div class="close__track">
+        <article class="panel" style="--c: #ff5d8f">
+          <div class="panel__info">
+            <p class="mono panel__idx"><i class="dot"></i>01 / 04 — Featured</p>
+            <h2 class="serif panel__title">Unmix</h2>
+            <p class="panel__lede">Talk over a song, or drop any clip. Neural models split it into voices, drums, bass, guitar and piano, and Whisper writes the lyrics word by word.</p>
+            <dl class="panel__facts mono">
+              <div><dt>Models</dt><dd>BS-RoFormer · HT-Demucs · MossFormer2</dd></div>
+              <div><dt>Speed</dt><dd>37× faster on a T4 than on CPU</dd></div>
+              <div><dt>Quality</dt><dd>170+ automated tests</dd></div>
+            </dl>
+            <a class="mono link" href="https://github.com/Harsh1tSh/unmix" target="_blank" rel="noopener" data-scramble>Read the code ↗</a>
+          </div>
+          <figure class="panel__media"><img src="/img/unmix-board.webp" alt="Unmix stem board: nine sources with waveforms, spectrograms and band meters" loading="lazy"></figure>
+        </article>
+        <article class="panel" style="--c: #4ade80">
+          <div class="panel__info">
+            <p class="mono panel__idx"><i class="dot"></i>02 / 04 — Featured</p>
+            <h2 class="serif panel__title">DataVisual</h2>
+            <p class="panel__lede">Draw tables and relationships on a canvas. Every saved version writes the migration from the last one — and it never touches a live database.</p>
+            <dl class="panel__facts mono">
+              <div><dt>Targets</dt><dd>Supabase · Postgres · MySQL · SQLite</dd></div>
+              <div><dt>Runs</dt><dd>Entirely in the browser</dd></div>
+              <div><dt>Imports</dt><dd>Migration folders or SQL dumps</dd></div>
+            </dl>
+            <a class="mono link" href="https://harsh1tsh.github.io/datavisual/" target="_blank" rel="noopener" data-scramble>Open it live ↗</a>
+          </div>
+          <figure class="panel__media"><img src="/img/datavisual-changes.webp" alt="DataVisual canvas with the Changes panel showing a generated migration" loading="lazy"></figure>
+        </article>
+        <article class="panel" style="--c: #ff8a3d">
+          <div class="panel__info">
+            <p class="mono panel__idx"><i class="dot"></i>03 / 04 — Featured</p>
+            <h2 class="serif panel__title">Tide</h2>
+            <p class="panel__lede">A local-first phone app for the moment the urge to scroll hits. Tap the orb, ride the wave for a minute or two, then decide.</p>
+            <dl class="panel__facts mono">
+              <div><dt>Data</dt><dd>IndexedDB, on the phone</dd></div>
+              <div><dt>Sync</dt><dd>AES-GCM, server sees ciphertext</dd></div>
+              <div><dt>Tests</dt><dd>Vitest + Playwright at 390px</dd></div>
+            </dl>
+            <a class="mono link" href="https://github.com/Harsh1tSh/tide" target="_blank" rel="noopener" data-scramble>Read the code ↗</a>
+          </div>
+          <figure class="panel__media panel__media--phones"><img src="/img/tide-phones.webp" alt="Three Tide screens: the orb, the breathing timer and the weekly numbers" loading="lazy"></figure>
+        </article>
+        <article class="panel" style="--c: #c4b5fd">
+          <div class="panel__info">
+            <p class="mono panel__idx"><i class="dot"></i>04 / 04 — Featured</p>
+            <h2 class="serif panel__title">MyNotion</h2>
+            <p class="panel__lede">A Notion-style workspace for a few friends. Edits appear on the other person’s screen as they type, with presence and comments, and it all runs on free tiers.</p>
+            <dl class="panel__facts mono">
+              <div><dt>Editor</dt><dd>Blocks, slash menu, inline and block maths</dd></div>
+              <div><dt>Databases</dt><dd>Board · table · calendar · list · gallery</dd></div>
+              <div><dt>Live</dt><dd>Live sync, presence, page history</dd></div>
+            </dl>
+            <a class="mono link" href="https://mynotion-blue.vercel.app" target="_blank" rel="noopener" data-scramble>Open it live ↗</a>
+          </div>
+          <figure class="panel__media panel__media--centre"><img src="/img/mynotion-math.webp" alt="MyNotion page rendering inline and block equations: the quadratic formula, a sum, a product and an integral" loading="lazy"></figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. record -->
+    <section class="record" data-section="record">
+      <div class="record__head mono"><span>/ Record</span><span>Numbers I can point to</span></div>
+      <div class="stats">
+        <div class="stat"><span class="stat__n serif" data-count-to="546">546</span><span class="mono">LeetCode problems solved</span></div>
+        <div class="stat"><span class="stat__n serif" data-count-to="1955">1955</span><span class="mono">Peak contest rating</span></div>
+        <div class="stat"><span class="stat__n serif" data-count-to="43">43</span><span class="mono">Public repositories</span></div>
+        <div class="stat"><span class="stat__n serif" data-count-to="170" data-suffix="+">170+</span><span class="mono">Tests in Unmix alone</span></div>
+      </div>
+      <ul class="timeline">
+        <li><span class="mono">Education</span><span class="serif">NIT Hamirpur</span><span class="mono">B.Tech + M.Tech, computer science — dual degree</span></li>
+        <li><span class="mono">Community</span><span class="serif">CAMEL-AI</span><span class="mono">Ambassador — multi-agent systems, MCP servers</span></li>
+        <li><span class="mono">Now</span><span class="serif">Unmix</span><span class="mono">Live separation over WebSockets, and inference in the browser</span></li>
+      </ul>
+      <div class="marquee mono" aria-label="Tools: Python, FastAPI, PyTorch, TypeScript, React, WebGL, Supabase, Postgres, Cloudflare Workers, Go, Django">
+        <div class="marquee__track" aria-hidden="true">
+          <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>TypeScript</span><span>React</span><span>WebGL / GLSL</span><span>Supabase</span><span>Postgres</span><span>Cloudflare Workers</span><span>Go</span><span>Django</span>
+          <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>TypeScript</span><span>React</span><span>WebGL / GLSL</span><span>Supabase</span><span>Postgres</span><span>Cloudflare Workers</span><span>Go</span><span>Django</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. finale -->
+    <section class="finale" id="contact" data-section="finale">
+      <p class="finale__pre mono">Thanks for scrolling &amp;</p>
+      <h2 class="finale__title serif"><a href="mailto:hepta1000@gmail.com">Let’s <em>talk</em></a></h2>
+      <div class="finale__mail mono">
+        <a href="mailto:hepta1000@gmail.com" data-scramble>hepta1000@gmail.com</a>
+        <button type="button" data-copy="hepta1000@gmail.com">[ Copy ]</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <a class="foot__up" href="#top" aria-label="Back to top">↑</a>
+    <p>Planning something?<br>Say hello.</p>
+    <p><a href="https://github.com/Harsh1tSh" target="_blank" rel="noopener" data-scramble>GitHub ↗</a> <a href="https://www.linkedin.com/in/harshit-sharma-6b883a193/" target="_blank" rel="noopener" data-scramble>LinkedIn ↗</a> <a href="https://leetcode.com/u/Heptaa/" target="_blank" rel="noopener" data-scramble>LeetCode ↗</a></p>
+    <p>Hamirpur, IN<br><span data-clock>--:--</span> (IST)</p>
+    <p>Designed &amp; built<br>by Harshit · © 2026</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
