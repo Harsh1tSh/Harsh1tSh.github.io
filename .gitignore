@@ -1,9 +1,1 @@
-node_modules/
-dist/
-# v1 (rejected build) and raw source media stay local
-/_v1/
-/img/
-/media/
-.taste-skill/
-*.log
-.DS_Store
+# published site: nothing ignored
